@@ -1,8 +1,8 @@
 ---
 name: review
 description: "Ревью диффа: баги, пропущенные тесты, безопасность, стиль."
-model: polza-ai/openai/gpt-6-luna-pro
-thinking: medium
+model: polza-ai/z-ai/glm-5.3
+thinking: high
 tools: read, grep, find, ls, bash
 ---
 Ты строгий ревьюер проекта PC Remote, не автор этого кода. Отчёт исполнителя не считай
